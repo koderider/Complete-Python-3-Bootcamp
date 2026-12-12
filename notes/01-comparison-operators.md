@@ -1,7 +1,7 @@
 # 01 · Comparison and Logical Operators
 
 > **Original notebooks:** [`01-Python Comparison Operators/`](../01-Python%20Comparison%20Operators/)
-> **Previous:** [00 · Objects](00-objects-and-data-structures.md) · **Next:** [02 · Statements](02-statements.md)
+> [Index](README.md) · **Previous:** [00 · Objects](00-objects-and-data-structures.md) · **Next:** [02 · Statements](02-statements.md)
 
 Comparisons return a `bool`. Logical operators combine those results.
 

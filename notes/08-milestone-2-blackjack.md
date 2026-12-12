@@ -1,7 +1,9 @@
 # 08 · Milestone Project 2: Blackjack
 
 > **Original notebooks:** [`08-Milestone Project - 2/`](../08-Milestone%20Project%20-%202/)
-> **Previous:** [07 · Errors & testing](07-errors-and-testing.md) · **Next:** [09 · Built-ins](09-built-in-functions.md)
+> [Index](README.md) · **Previous:** [07 · Errors & testing](07-errors-and-testing.md) · **Next:** [09 · Built-ins](09-built-in-functions.md)
+
+> **Warm-up first:** the course now opens this section with `00-Milestone-2-Warmup-Project.ipynb`. It builds the card game *War* from `Card`, `Deck` and `Player` classes. Same building blocks as Blackjack, with simpler rules.
 
 **Goal:** a simplified text Blackjack game (one human player against an automated dealer), built with **classes** (section 05) and **exception handling** (section 07).
 

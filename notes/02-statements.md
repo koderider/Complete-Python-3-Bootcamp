@@ -1,7 +1,7 @@
 # 02 · Statements: Control Flow
 
 > **Original notebooks:** [`02-Python Statements/`](../02-Python%20Statements/)
-> **Previous:** [01 · Operators](01-comparison-operators.md) · **Next:** [03 · Functions](03-functions.md)
+> [Index](README.md) · **Previous:** [01 · Operators](01-comparison-operators.md) · **Next:** [03 · Functions](03-functions.md)
 
 Python uses **indentation** (4 spaces by convention) instead of braces to mark blocks. A colon `:` opens a block.
 

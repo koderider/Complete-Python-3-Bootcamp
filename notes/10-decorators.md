@@ -1,7 +1,7 @@
 # 10 · Decorators
 
 > **Original notebooks:** [`10-Python Decorators/`](../10-Python%20Decorators/)
-> **Previous:** [09 · Built-ins](09-built-in-functions.md) · **Next:** [11 · Generators](11-generators.md)
+> [Index](README.md) · **Previous:** [09 · Built-ins](09-built-in-functions.md) · **Next:** [11 · Generators](11-generators.md)
 
 A **decorator** takes a function, wraps it in extra behaviour, and returns the wrapped version. The `@` syntax is just shorthand:
 

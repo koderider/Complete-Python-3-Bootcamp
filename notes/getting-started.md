@@ -1,7 +1,7 @@
 # Getting Started (2026 setup)
 
-> Replaces the original `Jupyter (iPython) Notebooks Guide.ipynb` and `FAQ.ipynb`.
-> **Back to:** [index](README.md)
+> A modern companion to the course's `Jupyter (iPython) Notebooks Guide.ipynb`.
+> [Index](README.md) · **Next:** [00 · Objects](00-objects-and-data-structures.md)
 
 ## Three ways to run the course material
 
@@ -23,7 +23,7 @@ cd Complete-Python-3-Bootcamp
 # 3. Create a project environment with a modern Python and Jupyter
 uv python install 3.13
 uv venv --python 3.13
-uv pip install jupyterlab ipywidgets pytest
+uv pip install jupyterlab ipywidgets pytest requests beautifulsoup4 pillow pypdf send2trash
 
 # 4. Open the notebooks
 uv run jupyter lab
@@ -65,6 +65,6 @@ flowchart LR
 
 **I get `ModuleNotFoundError`.** The package isn't installed in the environment your kernel uses. Run `uv pip install <name>`, or in a notebook cell `%pip install <name>` (which installs into the current kernel).
 
-**The notebooks say Python 3.6. Does that matter?** Nearly everything still runs on 3.13. Where the old idioms are outdated, the [notes](README.md) flag it with **"Outdated in the original"**, and [What's new since 2018](whats-new-since-2018.md) lists every change.
+**Most notebooks say Python 3.6 in their metadata. Does that matter?** That's just the version they were last run with. Nearly everything still runs on 3.13. Where the old idioms are outdated, the [notes](README.md) flag it with **"Outdated in the original"**, and [What's new since 2018](whats-new-since-2018.md) lists every change.
 
 **Where's the video course?** These notes are standalone study notes. The original course is by Pierian Data; see the main [README](../README.md).

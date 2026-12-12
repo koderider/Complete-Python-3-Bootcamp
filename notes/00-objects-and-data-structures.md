@@ -1,7 +1,7 @@
 # 00 · Objects and Data Structures
 
 > **Original notebooks:** [`00-Python Object and Data Structure Basics/`](../00-Python%20Object%20and%20Data%20Structure%20Basics/)
-> **Next:** [01 · Comparison operators](01-comparison-operators.md)
+> [Index](README.md) · **Previous:** [Getting started](getting-started.md) · **Next:** [01 · Operators](01-comparison-operators.md)
 
 Everything in Python is an **object**: it has a type, a value and an identity. A variable is just a **name tag** attached to an object, not a box that holds it.
 
@@ -210,7 +210,7 @@ assert (a, b) == (2, 1)
 single = (1,)                   # the trailing comma makes it a tuple; (1) is just 1
 ```
 
-For records with named fields, prefer `typing.NamedTuple` or a `dataclass`. See [15 · Advanced OOP](15-advanced-oop.md).
+For records with named fields, prefer `typing.NamedTuple` or a `dataclass`. See [Extra · Advanced OOP](extra-advanced-oop.md).
 
 ---
 

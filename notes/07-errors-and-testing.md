@@ -1,7 +1,7 @@
 # 07 · Errors, Exception Handling and Testing
 
 > **Original notebooks & files:** [`07-Errors and Exception Handling/`](../07-Errors%20and%20Exception%20Handling/)
-> **Previous:** [06 · Modules](06-modules-and-packages.md) · **Next:** [08 · Milestone 2](08-milestone-2-blackjack.md)
+> [Index](README.md) · **Previous:** [06 · Modules](06-modules-and-packages.md) · **Next:** [08 · Milestone 2](08-milestone-2-blackjack.md)
 
 ## Syntax errors vs exceptions
 

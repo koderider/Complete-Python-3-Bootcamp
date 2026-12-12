@@ -5,6 +5,8 @@ Convention used in the notes:
   ```py      -> illustrative only (needs input, network, a newer Python, etc.)
 
 Blocks in one file share a namespace, top to bottom, like notebook cells.
+Blocks that need an uninstalled third-party library (bs4, PIL, pypdf) are
+reported as skipped; install them with: pip install beautifulsoup4 pillow pypdf
 Usage:  python tools/check_notes.py [notes/some-file.md ...]
 """
 
@@ -22,6 +24,9 @@ BLOCK = re.compile(r"^```python\n(.*?)^```", re.DOTALL | re.MULTILINE)
 NOTES = Path(__file__).resolve().parent.parent / "notes"
 
 
+SKIPPED: list[str] = []
+
+
 def check(path: Path) -> list[str]:
     errors: list[str] = []
     module = types.ModuleType(f"notes_{path.stem.replace('-', '_')}")
@@ -33,6 +38,8 @@ def check(path: Path) -> list[str]:
         try:
             with contextlib.redirect_stdout(io.StringIO()):
                 exec(compile(match.group(1), f"{path.name}:{line}", "exec"), namespace)  # noqa: S102 - running the snippets is the point
+        except ModuleNotFoundError as exc:  # third-party library not installed
+            SKIPPED.append(f"{path.name} block {number} (needs `{exc.name}`)")
         except Exception:  # noqa: BLE001 - report every failure
             errors.append(f"{path.name} block {number} (line {line}):\n{traceback.format_exc(limit=1)}")
     return errors
@@ -44,7 +51,10 @@ def main(argv: list[str]) -> int:
     for failure in failures:
         print(failure)
     blocks = sum(len(BLOCK.findall(f.read_text(encoding="utf-8"))) for f in files)
-    print(f"{blocks - len(failures)}/{blocks} runnable blocks passed in {len(files)} files")
+    for skipped in SKIPPED:
+        print("skipped:", skipped)
+    passed = blocks - len(failures) - len(SKIPPED)
+    print(f"{passed}/{blocks} runnable blocks passed, {len(SKIPPED)} skipped, in {len(files)} files")
     return 1 if failures else 0
 
 

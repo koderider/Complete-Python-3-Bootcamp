@@ -1,7 +1,7 @@
-# 15 · Advanced OOP
+# Extra · Advanced OOP
 
-> **Original notebook:** [`15-Advanced OOP/`](../15-Advanced%20OOP/)
-> **Previous:** [14 · Advanced data structures](14-advanced-data-structures.md) · **Next:** [16 · GUIs](16-gui-widgets.md)
+> **Extra: not in the current course.** Pierian Data dropped this section from its newer course. This note is kept because the topic still matters. The 2018 notebook is still available in this repo's [history](https://github.com/koderider/Complete-Python-3-Bootcamp/tree/c2407e5f71f48d23e029eb66d0beb366bcb0e3c9/15-Advanced%20OOP).
+> [Index](README.md) · **Previous:** [19 · GUIs](19-gui-widgets.md) · **Next:** [Extra · Concurrency](extra-concurrency.md)
 
 ## Why `self`?
 

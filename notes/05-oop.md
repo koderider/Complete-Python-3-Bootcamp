@@ -1,7 +1,7 @@
 # 05 · Object-Oriented Programming
 
 > **Original notebooks:** [`05-Object Oriented Programming/`](../05-Object%20Oriented%20Programming/)
-> **Previous:** [04 · Milestone 1](04-milestone-1-tic-tac-toe.md) · **Next:** [06 · Modules](06-modules-and-packages.md)
+> [Index](README.md) · **Previous:** [04 · Milestone 1](04-milestone-1-tic-tac-toe.md) · **Next:** [06 · Modules](06-modules-and-packages.md)
 
 A **class** is a blueprint. An **instance** is a thing built from it. Classes bundle **state** (attributes) with **behaviour** (methods).
 
@@ -197,4 +197,4 @@ assert math.isclose(c.surface_area(), 94.24777960769379)
 3. `__init__`, `__repr__` and `__eq__`.
 </details>
 
-**Deeper dive:** [15 · Advanced OOP](15-advanced-oop.md) covers multiple inheritance, the MRO, `super()` and Protocols.
+**Deeper dive:** [Extra · Advanced OOP](extra-advanced-oop.md) covers multiple inheritance, the MRO, `super()` and Protocols.

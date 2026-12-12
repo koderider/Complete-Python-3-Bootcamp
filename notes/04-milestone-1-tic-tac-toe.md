@@ -1,7 +1,9 @@
 # 04 · Milestone Project 1: Tic-Tac-Toe
 
 > **Original notebooks:** [`04-Milestone Project - 1/`](../04-Milestone%20Project%20-%201/)
-> **Previous:** [03 · Functions](03-functions.md) · **Next:** [05 · OOP](05-oop.md)
+> [Index](README.md) · **Previous:** [03 · Functions](03-functions.md) · **Next:** [05 · OOP](05-oop.md)
+
+> **Warm-up first:** the course now opens this section with `00-Warm-Up-Project-Exercises.ipynb`. It practises displaying information, accepting user input and validating it, which are exactly the I/O pieces used below.
 
 **Goal:** a two-player game in the terminal, built only from what sections 00–03 cover: lists, loops, functions and `input()`.
 

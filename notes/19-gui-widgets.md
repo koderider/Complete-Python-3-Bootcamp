@@ -1,7 +1,7 @@
-# 16 · Bonus: Interactive Widgets and GUIs
+# 19 · Bonus: Interactive Widgets and GUIs
 
-> **Original notebooks:** [`16-Bonus Material - Introduction to GUIs/`](../16-Bonus%20Material%20-%20Introduction%20to%20GUIs/)
-> **Previous:** [15 · Advanced OOP](15-advanced-oop.md) · **Next:** [17 · Concurrency](17-concurrency.md)
+> **Original notebooks:** [`19-Bonus Material - Introduction to GUIs/`](../19-Bonus%20Material%20-%20Introduction%20to%20GUIs/)
+> [Index](README.md) · **Previous:** [18 · Milestone 3](18-milestone-3-capstone.md) · **Next:** [Extra · Advanced OOP](extra-advanced-oop.md)
 
 > **Why this note is short:** the original eight notebooks are a widget-by-widget catalogue of **ipywidgets**, which only works inside Jupyter. The API details have changed since (ipywidgets 8 and JupyterLab 4), and the official docs are the better reference. This note gives you the mental model and points you to the right tool.
 

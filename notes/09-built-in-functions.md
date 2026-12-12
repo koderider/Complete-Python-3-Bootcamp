@@ -1,7 +1,7 @@
 # 09 · Useful Built-in Functions
 
-> **Original notebooks:** [`09-Built-in Functions/`](../09-Built-in%20Functions/)
-> **Previous:** [08 · Milestone 2](08-milestone-2-blackjack.md) · **Next:** [10 · Decorators](10-decorators.md)
+> **Original notebooks:** [`09-Empty-Section-Skip/`](../09-Empty-Section-Skip/). Pierian Data labels this folder "skip" because it's no longer part of the video course, but the notebooks are still there, and these built-ins are worth knowing.
+> [Index](README.md) · **Previous:** [08 · Milestone 2](08-milestone-2-blackjack.md) · **Next:** [10 · Decorators](10-decorators.md)
 
 These built-ins all take **iterables**, and most return **lazy iterators**: values are produced on demand and can be consumed only once.
 

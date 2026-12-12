@@ -1,7 +1,7 @@
-# 12 · Final Capstone Project
+# 18 · Milestone Project 3: Final Capstone
 
-> **Original notebooks:** [`12-Final Capstone Python Project/`](../12-Final%20Capstone%20Python%20Project/)
-> **Previous:** [11 · Generators](11-generators.md) · **Next:** [13 · Standard library](13-standard-library.md)
+> **Original notebooks:** [`18-Milestone Project - 3/`](../18-Milestone%20Project%20-%203/)
+> [Index](README.md) · **Previous:** [17 · Advanced data structures](17-advanced-data-structures.md) · **Next:** [19 · GUIs](19-gui-widgets.md)
 
 Pick **one** project you care about and finish it. A small project you finish teaches more than a large one you abandon.
 
@@ -39,7 +39,9 @@ quadrantChart
 | **Games** | Hangman, Conway's Game of Life, Mastermind | `random`, `curses` / `pygame` |
 | **APIs** | a small REST service with validation | `fastapi`, `pydantic` |
 
-## Worked example: bank account manager (the course's suggested walkthrough, redesigned)
+## Worked example: bank account manager
+
+The 2018 course included a walkthrough for this project. The current course dropped it, so here's a redesigned version.
 
 ```mermaid
 classDiagram

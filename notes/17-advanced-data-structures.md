@@ -1,7 +1,7 @@
-# 14 · Advanced Objects and Data Structures
+# 17 · Advanced Objects and Data Structures
 
-> **Original notebooks:** [`14-Advanced Python Objects and Data Structures/`](../14-Advanced%20Python%20Objects%20and%20Data%20Structures/)
-> **Previous:** [13 · Standard library](13-standard-library.md) · **Next:** [15 · Advanced OOP](15-advanced-oop.md)
+> **Original notebooks:** [`17-Advanced Python Objects and Data Structures/`](../17-Advanced%20Python%20Objects%20and%20Data%20Structures/)
+> [Index](README.md) · **Previous:** [16 · Email](16-emailing-with-python.md) · **Next:** [18 · Milestone 3](18-milestone-3-capstone.md)
 
 A deeper tour of methods on the core types, plus copying and context managers.
 

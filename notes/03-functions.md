@@ -1,7 +1,7 @@
 # 03 · Methods and Functions
 
 > **Original notebooks:** [`03-Methods and Functions/`](../03-Methods%20and%20Functions/)
-> **Previous:** [02 · Statements](02-statements.md) · **Next:** [04 · Milestone 1](04-milestone-1-tic-tac-toe.md)
+> [Index](README.md) · **Previous:** [02 · Statements](02-statements.md) · **Next:** [04 · Milestone 1](04-milestone-1-tic-tac-toe.md)
 
 - A **method** is a function that belongs to an object: `"abc".upper()`, `my_list.append(4)`.
 - A **function** is a reusable, named block of code: `len(x)`, or one you write with `def`.

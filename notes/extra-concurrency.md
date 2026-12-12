@@ -1,9 +1,9 @@
-# 17 · Concurrency: Threads, Processes and asyncio
+# Extra · Concurrency: Threads, Processes and asyncio
 
-> **Original notebook & scripts:** [`17-Parallel Processing/`](../17-Parallel%20Processing/)
-> **Previous:** [16 · GUIs](16-gui-widgets.md) · **Next:** [What's new since 2018](whats-new-since-2018.md)
+> **Extra: not in the current course.** Pierian Data dropped this section from its newer course. This note is kept because the topic still matters. The 2018 notebook is still available in this repo's [history](https://github.com/koderider/Complete-Python-3-Bootcamp/tree/c2407e5f71f48d23e029eb66d0beb366bcb0e3c9/17-Parallel%20Processing).
+> [Index](README.md) · **Previous:** [Extra · Advanced OOP](extra-advanced-oop.md) · **Next:** [What's new since 2018](whats-new-since-2018.md)
 
-> **Rewritten, not just refreshed.** The original uses `multiprocessing.dummy`, a manual `Pool()`/`close()`/`join()`, and scrapes sites over plain `http://`. Three things have changed since: `concurrent.futures` became the standard high-level API, `asyncio` matured, and Python 3.13 and 3.14 introduced a **free-threaded build without the GIL**.
+> **Rewritten, not just refreshed.** The 2018 notebook used `multiprocessing.dummy`, a manual `Pool()`/`close()`/`join()`, and scrapes sites over plain `http://`. Three things have changed since: `concurrent.futures` became the standard high-level API, `asyncio` matured, and Python 3.13 and 3.14 introduced a **free-threaded build without the GIL**.
 
 ## Concurrency vs parallelism
 

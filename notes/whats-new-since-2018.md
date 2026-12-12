@@ -1,8 +1,9 @@
 # What's New Since 2018 (Python 3.6 → 3.14+)
 
-> **Previous:** [17 · Concurrency](17-concurrency.md) · **Back to:** [index](README.md)
+> [Index](README.md) · **Previous:** [Extra · Concurrency](extra-concurrency.md)
 
-The original notebooks were written for **Python 3.6**, which reached end of life in December 2021. This page lists what changed, so you can modernise anything you copy from the old notebooks.
+
+This course started on **Python 3.6** (end of life December 2021), and most of its notebooks were last run on it, even in the current 2025 version. This page lists what changed since, so you can modernise anything you copy from them.
 
 ## Version timeline
 
@@ -27,21 +28,21 @@ timeline
 |---|---|---|---|
 | f-strings everywhere | 3.6 / 3.12 | `"%s" % x`, `.format()` → `f"{x}"` | [00](00-objects-and-data-structures.md#formatting-use-f-strings) |
 | self-documenting f-strings | 3.8 | `f"x={x}"` → `f"{x=}"` | [00](00-objects-and-data-structures.md) |
-| dicts keep insertion order | 3.7 | `OrderedDict` → plain `dict` | [13](13-standard-library.md#collections) |
+| dicts keep insertion order | 3.7 | `OrderedDict` → plain `dict` | [12](12-advanced-modules.md#collections) |
 | dict merge | 3.9 | `{**a, **b}` → `a \| b` | [00](00-objects-and-data-structures.md#dictionaries) |
 | `@dataclass` | 3.7 | hand-written `__init__`/`__repr__` → `@dataclass` | [05](05-oop.md) |
 | walrus `:=` | 3.8 | compute twice → assign inline | [02](02-statements.md) |
 | `match` statement | 3.10 | long `if/elif` chains on data shape | [02](02-statements.md) |
-| `breakpoint()` | 3.7 | `import pdb; pdb.set_trace()` | [13](13-standard-library.md#debugging) |
+| `breakpoint()` | 3.7 | `import pdb; pdb.set_trace()` | [12](12-advanced-modules.md#debugging) |
 | `pathlib` as the default | 3.4+, now idiomatic | `os.path.join` → `Path(...) / "x"` | [00](00-objects-and-data-structures.md#files) |
-| time zones built in | 3.9 | `pytz` → `zoneinfo` | [13](13-standard-library.md) |
-| `datetime.utcnow()` deprecated | 3.12 | → `datetime.now(timezone.utc)` | [13](13-standard-library.md) |
-| type hints, modern syntax | 3.9 / 3.10 / 3.12 | `List[int]`, `Optional[str]` → `list[int]`, `str \| None` | [00](00-objects-and-data-structures.md), [15](15-advanced-oop.md) |
+| time zones built in | 3.9 | `pytz` → `zoneinfo` | [12](12-advanced-modules.md) |
+| `datetime.utcnow()` deprecated | 3.12 | → `datetime.now(timezone.utc)` | [12](12-advanced-modules.md) |
+| type hints, modern syntax | 3.9 / 3.10 / 3.12 | `List[int]`, `Optional[str]` → `list[int]`, `str \| None` | [00](00-objects-and-data-structures.md), [extra](extra-advanced-oop.md) |
 | exception notes & groups | 3.11 | – → `e.add_note()`, `except*` | [07](07-errors-and-testing.md) |
-| `asyncio.TaskGroup` | 3.11 | `gather` + manual cleanup → structured concurrency | [17](17-concurrency.md) |
-| `tomllib` | 3.11 | third-party → built in | [13](13-standard-library.md) |
+| `asyncio.TaskGroup` | 3.11 | `gather` + manual cleanup → structured concurrency | [extra](extra-concurrency.md) |
+| `tomllib` | 3.11 | third-party → built in | [12](12-advanced-modules.md) |
 | `distutils` removed | 3.12 | `setup.py` → `pyproject.toml` | [06](06-modules-and-packages.md) |
-| free-threaded build | 3.13 / 3.14 | GIL-bound threads → optional true parallelism | [17](17-concurrency.md) |
+| free-threaded build | 3.13 / 3.14 | GIL-bound threads → optional true parallelism | [extra](extra-concurrency.md) |
 | UTF-8 as the default encoding | 3.15 | platform-dependent → UTF-8 | [00](00-objects-and-data-structures.md#files) |
 
 ## Tooling then vs now

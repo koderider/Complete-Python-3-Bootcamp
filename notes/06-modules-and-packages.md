@@ -1,7 +1,7 @@
 # 06 · Modules and Packages
 
 > **Original notebooks & files:** [`06-Modules and Packages/`](../06-Modules%20and%20Packages/)
-> **Previous:** [05 · OOP](05-oop.md) · **Next:** [07 · Errors & testing](07-errors-and-testing.md)
+> [Index](README.md) · **Previous:** [05 · OOP](05-oop.md) · **Next:** [07 · Errors & testing](07-errors-and-testing.md)
 
 | Term | What it is |
 |---|---|
@@ -65,7 +65,7 @@ if __name__ == "__main__":     # runs only when executed directly
     print("running one.py as a script")
 ```
 
-This guard is what makes a file **both importable and runnable**. It's also required on Windows and macOS when using `multiprocessing` (see [17](17-concurrency.md)).
+This guard is what makes a file **both importable and runnable**. It's also required on Windows and macOS when using `multiprocessing` (see [extra](extra-concurrency.md)).
 
 ## Command-line arguments
 
@@ -100,7 +100,7 @@ flowchart LR
 | Install a specific Python | download an installer | `uv python install 3.13` |
 | Run a one-off tool | `pip install ruff && ruff check` | `uvx ruff check` |
 
-> **Outdated in the original:** `setup.py` and `distutils`. `distutils` was **removed** in Python 3.12, and packaging metadata now lives in `pyproject.toml` (PEP 621).
+> **Outdated in older tutorials:** `setup.py` and `distutils`. `distutils` was **removed** in Python 3.12, and packaging metadata now lives in `pyproject.toml` (PEP 621).
 >
 > **Never** `sudo pip install` into the system Python. Many Linux distributions now block it outright (PEP 668).
 

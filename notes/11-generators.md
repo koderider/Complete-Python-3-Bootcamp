@@ -1,7 +1,7 @@
 # 11 · Iterators and Generators
 
 > **Original notebooks:** [`11-Python Generators/`](../11-Python%20Generators/)
-> **Previous:** [10 · Decorators](10-decorators.md) · **Next:** [12 · Capstone](12-capstone.md)
+> [Index](README.md) · **Previous:** [10 · Decorators](10-decorators.md) · **Next:** [12 · Advanced modules](12-advanced-modules.md)
 
 ## Iterable vs iterator
 
